@@ -1,0 +1,17 @@
+@{
+    ViewData["Title"] = "桌球遊戲";
+}
+<link rel="stylesheet" href="~/css/style.css">
+<div class="menu">
+    <h1>桌球遊戲</h1>
+    <button onclick="startGame()">開始遊戲</button>
+    <button onclick="pauseGame()">暫停遊戲</button>
+    <label for="speed">速度：</label>
+    <select id="speed" onchange="changeSpeed()">
+        <option value="1">慢</option>
+        <option value="2">普通</option>
+        <option value="4">快</option>
+    </select>
+</div>
+<canvas id="gameCanvas" width="800" height="600"></canvas>
+<script src="~/js/game.js"></script>

@@ -1,0 +1,18 @@
+body {
+    margin: 0;
+    font-family: "Microsoft JhengHei", sans-serif;
+    background-color: black;
+    color: white;
+}
+.menu {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    z-index: 10;
+}
+canvas {
+    display: block;
+    margin: 0 auto;
+    background-color: black;
+    border: 2px solid white;
+}
